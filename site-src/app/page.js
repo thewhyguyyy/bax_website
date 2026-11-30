@@ -10,6 +10,7 @@ import WhatWeDoCarousel from "@/components/WhatWeDoCarousel";
 import Gallery from "@/components/Gallery";
 import CTABand from "@/components/CTABand";
 import Reveal from "@/components/Reveal";
+import BlogCard from "@/components/BlogCard";
 import Link from "next/link";
 import { Play } from "lucide-react";
 import {
@@ -23,6 +24,7 @@ import {
   athletes,
   athletesSection,
   impactStats,
+  blogPosts,
 } from "@/content/site";
 
 export const metadata = {
@@ -35,6 +37,10 @@ export default function HomePage() {
   const homeTeam = homeTeamSlugs
     .map((slug) => team.find((p) => p.slug === slug))
     .filter(Boolean);
+
+  const latestPosts = [...blogPosts]
+    .sort((a, b) => new Date(b.date) - new Date(a.date))
+    .slice(0, 3);
 
   return (
     <>
@@ -157,6 +163,32 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Blog teaser */}
+      {latestPosts.length > 0 && (
+        <section className="bg-white py-20">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+            <Reveal>
+              <SectionHeading eyebrow="From The Field" heading="The BAX Blog" />
+            </Reveal>
+            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {latestPosts.map((post, i) => (
+                <Reveal key={post.slug} delay={i * 0.1}>
+                  <BlogCard post={post} />
+                </Reveal>
+              ))}
+            </div>
+            <p className="mt-6 text-center">
+              <Link
+                href="/blog"
+                className="font-display text-sm font-bold uppercase tracking-widest text-purple-600 underline-offset-4 transition-colors hover:text-coral-500 hover:underline"
+              >
+                Read all posts →
+              </Link>
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* 3.4 Credibility / Associations */}
       <section className="bg-lavender-50 py-16">

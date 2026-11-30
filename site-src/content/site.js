@@ -12,6 +12,7 @@ export const nav = {
     { label: "What We Do", href: "/what-we-do" },
     { label: "About Us", href: "/about" },
     { label: "Contact Us", href: "/contact" },
+    { label: "Blog", href: "/blog" },
     { label: "Get Involved", href: "/get-involved", primary: true },
     {
       label: "Register as Athlete",
@@ -660,3 +661,248 @@ export const privacyPolicy = {
     },
   ],
 };
+
+// Blog: add a new object here to publish a post. Newest first.
+// `slug` becomes the URL (/blog/<slug>) and must be unique.
+// Each post's `body` is a list of content blocks, rendered in order:
+//   { type: "paragraph", text }
+//   { type: "heading", text }
+//   { type: "list", items: [string, ...] }
+//   { type: "faq", items: [{ q, a }, ...] }
+export const blogPosts = [
+  {
+    slug: "welcome-to-the-bax-blog",
+    title: "Welcome to the BAX Blog",
+    date: "2026-11-01",
+    excerpt:
+      "We're starting a weekly blog to share stories from the field — athlete journeys, event recaps, and what's next for inclusive sports in India.",
+    coverImage: "/images/hero-video-poster.jpg",
+    body: [
+      {
+        type: "paragraph",
+        text: "Welcome to the Beyond Ability X blog. Every weekend, we'll be sharing updates from the ground — athlete stories, event recaps, partnership news, and a look at what's coming next for inclusive sports in India.",
+      },
+      {
+        type: "paragraph",
+        text: "Check back regularly, and follow us on Instagram and LinkedIn for updates between posts.",
+      },
+    ],
+  },
+  {
+    slug: "para-athletics-in-india-sports-events-opportunities",
+    title: "Para Athletics in India: Sports, Events and Opportunities for Disabled Athletes",
+    date: "2026-11-22",
+    excerpt:
+      "65 medals at the Asian Para Games and counting — how para athletics works in India, its recent record, and how to get started.",
+    coverImage: "/images/blog/para-athletics-india-cover.jpg",
+    body: [
+      {
+        type: "paragraph",
+        text: "India's para-athletes won 65 medals at this October's Asian Para Games — more than any other sport brought home — and it says a lot about where para athletics in India stands right now.",
+      },
+      { type: "heading", text: "What para athletics actually involves" },
+      {
+        type: "paragraph",
+        text: "Para athletics is track and field adapted for athletes with impairments. The events will look familiar: sprints and middle-distance races on the track, and jumps and throws (javelin, shot put, discus, club throw) in the field — but what's different is classification. Athletes compete in classes grouped by the type and extent of impairment, shown by a letter and a number, such as T35 for a track event or F64 for a field event, and that's what keeps competition fair.",
+      },
+      {
+        type: "paragraph",
+        text: "It's one of the most open physical disability sports, because there's an event for a wide range of bodies and abilities.",
+      },
+      { type: "heading", text: "How far has India come?" },
+      { type: "paragraph", text: "The recent record is striking." },
+      {
+        type: "list",
+        items: [
+          "Paris 2024: India's para-athletics team won 17 medals — 4 gold, 6 silver and 7 bronze — the best tally the country has had in the sport. 38 para-athletes represented India in athletics, and India had never won a track medal at the Paralympics before Paris — then won four.",
+          "Kobe 2024: At the World Para Athletics Championships, India collected 17 medals, 6 of them gold, and finished sixth overall.",
+          "New Delhi 2025: India hosted the world championships for the first time and finished with 22 medals — 6 gold, 9 silver and 7 bronze — placing 10th, its best ever.",
+          "Nagoya 2026: At the Asian Para Games, India's team of 62 para-athletes returned with 65 medals — 22 gold, 19 silver and 24 bronze — second only to China.",
+        ],
+      },
+      { type: "heading", text: "Names worth knowing" },
+      {
+        type: "paragraph",
+        text: "Sumit Antil, Navdeep Singh, Praveen Kumar and Dharambir Nain have all been prominent at the top level, and Preethi Pal made history on the track at Paris. Simran Sharma has also been consistent, with a world championship gold in 2025.",
+      },
+      { type: "heading", text: "Events to aim for" },
+      { type: "paragraph", text: "If you're coming into the sport, here's the competitive ladder:" },
+      {
+        type: "list",
+        items: [
+          "Local and district meets",
+          "National para athletics championships",
+          "Khelo India Para Games",
+          "Asian Para Games",
+          "World Para Athletics Championships",
+          "The Paralympic Games",
+        ],
+      },
+      { type: "heading", text: "What opportunities does it open up?" },
+      {
+        type: "list",
+        items: [
+          "A proper career path: from local meets to selection camps and international events.",
+          "Government support: schemes such as TOPS back elite para-athletes with training and funding.",
+          "A bigger ecosystem: coaches, classifiers, physios and equipment suppliers are all part of it.",
+          "Visibility: every medal shows a young athlete that this is a real option.",
+        ],
+      },
+      { type: "heading", text: "How to get started" },
+      {
+        type: "list",
+        items: [
+          "Find a local athletics club or academy that welcomes para-athletes.",
+          "Contact your state para sports association or the Paralympic Committee of India.",
+          "Ask about classification early, so you know which events fit you.",
+          "Try a few events before choosing — many athletes switch between sprints, jumps and throws before they find their best.",
+          "If athletics isn't for you, explore other options, from archery and swimming to para cricket.",
+        ],
+      },
+      { type: "heading", text: "The short version" },
+      {
+        type: "paragraph",
+        text: "India's para athletics has moved from a handful of stars to a deep, competitive team. The pathway is clearer than it's ever been, and sports for disabled athletes are getting the attention they deserve. The next step belongs to whoever shows up at that first training session.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is para athletics?",
+            a: "It's track and field adapted for athletes with physical, visual or intellectual impairments, with events grouped into classes to keep competition fair.",
+          },
+          {
+            q: "How well has India done in para athletics?",
+            a: "India has done particularly well — 17 medals at Paris 2024, 22 at the 2025 World Championships, and 65 at the 2026 Asian Para Games.",
+          },
+          {
+            q: "How can I start in para athletics?",
+            a: "Begin with a local club, then contact your state para sports association or the Paralympic Committee of India for guidance on classification and competitions.",
+          },
+          {
+            q: "Do I need to be classified before I compete?",
+            a: "Yes — athletes are classified so they compete against others with similar impairments. Your association can tell you how it works.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "inclusive-sports-activities-for-people-with-physical-disabilities",
+    title: "Inclusive Sports Activities for People With Physical Disabilities",
+    date: "2026-11-29",
+    excerpt:
+      "A practical guide to disability sports in India — team sports, individual events, recreational options, and how to choose the right one for you.",
+    coverImage: "/images/blog/inclusive-sports-activities-cover.jpg",
+    body: [
+      {
+        type: "paragraph",
+        text: "The best sport is the one you'll actually turn up for. That's true for everyone, but it matters more when you're looking for activities for people with physical disabilities, because the right fit depends on your body, your goals and, honestly, what you enjoy.",
+      },
+      {
+        type: "paragraph",
+        text: "The good news is there's far more choice than most people realise. Here's a practical guide to the options.",
+      },
+      { type: "heading", text: "Why is it worth the effort?" },
+      {
+        type: "paragraph",
+        text: "Staying active isn't only about medals. The World Health Organization's guidelines recommend that adults living with disability aim for at least 150 to 300 minutes of moderate-intensity activity a week, or an equivalent amount of vigorous activity. That's the target, but it isn't the starting line — the US guidelines are clear that if you can't meet the targets, you should be active according to your abilities and avoid inactivity, because some activity beats none.",
+      },
+      {
+        type: "paragraph",
+        text: "Sport also brings things a gym routine can't: friends, routine, a bit of competition and a reason to get out of the house.",
+      },
+      { type: "heading", text: "Team sports" },
+      { type: "paragraph", text: "If you like company and a bit of noise, start here." },
+      {
+        type: "list",
+        items: [
+          "Wheelchair basketball: fast, physical and one of the most popular disability sports in the world. Players use sports wheelchairs built for quick turns.",
+          "Sitting volleyball: played on a smaller court, with players seated on the floor. It suits people with leg impairments and amputations.",
+          "Wheelchair rugby: a contact sport for people with limitations in both arms and legs.",
+          "Para cricket: physical disability cricket has its own teams and tournaments in India. India beat England 4-1 in a five-match T20 series in Ahmedabad in 2024.",
+        ],
+      },
+      { type: "heading", text: "Individual sports" },
+      { type: "paragraph", text: "If you'd rather work at your own pace, or train on your own schedule:" },
+      {
+        type: "list",
+        items: [
+          "Para swimming: water supports the body, which makes it a good fit for many people. It's also one of India's growing strengths — para swimming went from one medal to 11 at the latest Asian Para Games.",
+          "Para athletics: sprints, jumps and throws, with events split into classes by type of impairment.",
+          "Para archery and shooting: precision sports that reward focus more than raw strength. Sheetal Devi, for example, won mixed team bronze in archery at Paris 2024 at 17.",
+          "Para badminton and table tennis: quick, social and easy to start with a local club.",
+          "Boccia: a target-based ball game, played seated, often by people with higher support needs.",
+        ],
+      },
+      { type: "heading", text: "Recreational and fitness activities" },
+      { type: "paragraph", text: "Not everything has to be competitive. Plenty of people stay active with:" },
+      {
+        type: "list",
+        items: [
+          "Adaptive yoga and stretching: good for flexibility and relaxation.",
+          "Hand cycling or adapted cycling: para-cycling and para-rowing were among the new disciplines in India's Paris squad.",
+          "Seated strength training: resistance bands, light weights or machines.",
+          "Walking, swimming or wheeling groups: an easy way to start and meet people.",
+        ],
+      },
+      { type: "heading", text: "How to choose physical disability sports that suit you" },
+      { type: "paragraph", text: "A few questions help narrow things down:" },
+      {
+        type: "list",
+        items: [
+          "What do I enjoy? If you hate running, don't force yourself towards athletics because it's “obvious.”",
+          "Do I prefer a team or time alone? Both are valid.",
+          "What does my body need? Think about energy levels, pain, fatigue and mobility.",
+          "What's nearby? The best sport is one you can reach regularly.",
+          "What equipment is needed? Some sports need specialised chairs or prosthetics, so ask what clubs provide.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "On health and safety, research on physical activity notes that people living with disability may need to consult a healthcare professional or a physical activity and disability specialist to decide the type and amount of activity that's right for them. It's also sensible to increase activity gradually, starting with low-intensity options.",
+      },
+      { type: "heading", text: "The real barriers" },
+      {
+        type: "paragraph",
+        text: "It isn't only about willingness. One researcher on physical activity and disability points out that lack of transportation is one of the most common barriers. Cost, accessible facilities and coaches who know how to include everyone can be obstacles too. If you hit one of these, it's not a personal failing — it's a gap that needs fixing.",
+      },
+      { type: "heading", text: "Where to start in India" },
+      {
+        type: "list",
+        items: [
+          "Ask local sports clubs, schools and academies about inclusive sessions.",
+          "Get in touch with your state para sports association or the Paralympic Committee of India.",
+          "Look at the Khelo India Para Games — more than 1,300 athletes took part in each of the 2023 and 2025 editions.",
+          "Try a few activities before settling. Most clubs are happy to offer a trial session.",
+        ],
+      },
+      { type: "heading", text: "The short version" },
+      {
+        type: "paragraph",
+        text: "There's no single best option among disability sports. There's only the one that fits your body, your interests and your schedule. Try a few, start slowly, and give each one a fair chance. The right one tends to show itself quickly.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What are the best activities for people with physical disabilities?",
+            a: "It depends on the person, but popular options include wheelchair basketball, para swimming, para athletics, para archery, para badminton and adaptive yoga.",
+          },
+          {
+            q: "Do I need a doctor's approval before starting?",
+            a: "It's a good idea to speak to a healthcare professional, especially if you have a chronic condition, to find out what type and level of activity suits you.",
+          },
+          {
+            q: "How much activity should I aim for?",
+            a: "WHO guidelines suggest 150 to 300 minutes of moderate activity per week for adults living with disability, but any amount helps and you can build up gradually.",
+          },
+          {
+            q: "How can I find disability sports clubs near me?",
+            a: "Start with local sports clubs and schools, then contact your state para sports association or the Paralympic Committee of India.",
+          },
+        ],
+      },
+    ],
+  },
+];
