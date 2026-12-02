@@ -905,4 +905,237 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    slug: "top-para-athletes-in-india-inspiring-next-generation",
+    title: "Top Para Athletes in India Who Are Inspiring the Next Generation",
+    date: "2026-11-28",
+    excerpt:
+      "Eight Indian para-athletes whose medals, firsts, and comebacks are showing the next generation what's possible.",
+    coverImage: "/images/blog/top-para-athletes-cover.webp",
+    body: [
+      {
+        type: "paragraph",
+        text: "Nithya Sre Sivan was 11 when she watched the 2016 Paralympics on TV and realised she could have a future in para-badminton. In 2024, she won bronze at the Paralympics.",
+      },
+      {
+        type: "paragraph",
+        text: "That's how it works. Somebody sees someone like them on a podium, and the idea of what's possible shifts a little. India now has a growing group of para-athletes who are doing exactly that for the kids watching at home.",
+      },
+      {
+        type: "paragraph",
+        text: "This isn't an official ranking, and a list like this will always leave good people out. These are eight athletes with disabilities whose results and stories are worth knowing.",
+      },
+      { type: "heading", text: "1. Avani Lekhara, shooting" },
+      {
+        type: "paragraph",
+        text: "Avani is the name many people reach for first. At Paris 2024, she became the first Indian woman to win two Paralympic golds, defending her title in the women's 10m air rifle standing SH1 with a world record score. Defending a title is harder than winning one, because everyone's gunning for you.",
+      },
+      { type: "heading", text: "2. Sumit Antil, javelin" },
+      {
+        type: "paragraph",
+        text: "Sumit has a habit of breaking his own records. He became the first Indian man to defend a Paralympic title, winning the F64 javelin with a new Paralympic record, and he improved his own record three times in the competition. He was also India's flag-bearer at the opening ceremony in Paris, alongside Bhagyashree Jadhav.",
+      },
+      { type: "heading", text: "3. Preethi Pal, sprinting" },
+      {
+        type: "paragraph",
+        text: "Preethi is a good example of a first. Her bronze in the women's 100m T35 was India's first Paralympic medal in a track event, and a second bronze in the 200m made her the only Indian with two medals at those Games. She kept going this year too, picking up a silver in the women's 200m T35 at the Asian Para Games.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/preethi-pal-paris-2024.webp",
+        alt: "Preethi Pal celebrating with the Indian flag at Paris 2024",
+        caption: "Preethi Pal celebrating at Paris 2024.",
+      },
+      { type: "heading", text: "4. Sheetal Devi, archery" },
+      {
+        type: "paragraph",
+        text: "Sheetal competes in archery without arms. At Paris, she briefly set a world record in the ranking round, and at 17 became India's youngest Paralympic medallist, winning bronze in the mixed team event with Rakesh Kumar. For young athletes, that kind of story is hard to ignore.",
+      },
+      { type: "heading", text: "5. Vikrant Keni, para cricket" },
+      {
+        type: "paragraph",
+        text: "Cricket isn't a Paralympic sport yet, though efforts are under way to bring mixed disability cricket into the Asian Para Games and the Paralympics. Meanwhile, Vikrant Keni has been leading India's physically disabled team. He captained India to a 4-1 series win over England in Ahmedabad in 2024 and was named Batsman of the Series. In 2019, he also led India to a 36-run win over England in the World Series final.",
+      },
+      { type: "heading", text: "6. Mariyappan Thangavelu, high jump" },
+      {
+        type: "paragraph",
+        text: "If you want a lesson in lasting distance, look at Mariyappan. He won gold at Rio 2016, silver at Tokyo 2020 and bronze at Paris 2024, making him the first Indian to medal at three consecutive Paralympics.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/mariyappan-thangavelu-rio-2016.webp",
+        alt: "Mariyappan Thangavelu biting his Rio 2016 gold medal",
+        caption: "Mariyappan Thangavelu with his Rio 2016 gold medal.",
+      },
+      { type: "heading", text: "7. Deepthi Jeevanji, sprinting" },
+      {
+        type: "paragraph",
+        text: "Deepthi's bronze in the 400m T20 in Paris carries a different kind of weight. She was the first Indian athlete with an intellectual disability to win a Paralympic medal. It opens a door for a group of athletes who are often overlooked.",
+      },
+      { type: "heading", text: "8. Mona Agarwal, shooting" },
+      {
+        type: "paragraph",
+        text: "Mona won bronze at Paris, then followed it up in Japan. At the 2026 Asian Para Games, she took gold in the women's 50m rifle three positions SH1 with record scores, and she carried the flag at the closing ceremony with Nishad Kumar.",
+      },
+      { type: "heading", text: "Also worth knowing" },
+      {
+        type: "paragraph",
+        text: "Praveen Kumar turned his Tokyo silver into gold in Paris with a 2.08m jump in the T64 high jump, Navdeep Singh won the F41 javelin gold at 23 after finishing fourth at Tokyo, and Harvinder Singh became India's first Paralympic archery champion.",
+      },
+      { type: "heading", text: "What do they have in common?" },
+      { type: "paragraph", text: "The sports and the disabilities differ, but a few things repeat:" },
+      {
+        type: "list",
+        items: [
+          "They kept competing: Mariyappan's three medals in three Games didn't come from one good day.",
+          "They went first: Preethi, Deepthi and Harvinder each opened a door for someone else.",
+          "They had support: training, equipment and competition matter just as much as talent.",
+          "They're visible: you can't aspire to something you've never seen.",
+        ],
+      },
+      { type: "heading", text: "If you want to follow in their footsteps" },
+      {
+        type: "list",
+        items: [
+          "Find a local club, academy or school with inclusive sessions.",
+          "Contact your state para sports association or the Paralympic Committee of India.",
+          "Learn how classification works so you know which events suit you.",
+          "Try different sports, from athletics and shooting to archery, badminton or para cricket — the best fit isn't always the first one.",
+          "Look out for the Khelo India Para Games, a good first step into competition.",
+        ],
+      },
+      { type: "heading", text: "The short version" },
+      {
+        type: "paragraph",
+        text: "These athletes aren't only winning medals. They're changing the answer to a question many children never ask out loud: is there a place for me in sport? For more and more of them, the answer is yes, and sports for disabled athletes are finally getting the attention they deserve.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Who are the best-known para-athletes from India?",
+            a: "Names that come up often include Avani Lekhara, Sumit Antil, Mariyappan Thangavelu, Preethi Pal, Sheetal Devi and Vikrant Keni, among many others.",
+          },
+          {
+            q: "How many medals did India win at the Paris 2024 Paralympics?",
+            a: "India won 29 medals, including seven gold, nine silver and 13 bronze — its best ever.",
+          },
+          {
+            q: "Is cricket part of the Paralympics?",
+            a: "Not yet. Para cricket has its own national and international tournaments, and efforts are under way to bring mixed disability cricket into the Asian Para Games and the Paralympics.",
+          },
+          {
+            q: "Can athletes with disabilities in India start at any age?",
+            a: "Yes — many begin as teenagers or adults. Local clubs, state associations and events like the Khelo India Para Games are good starting points.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "disability-sports-in-india-new-opportunities",
+    title: "Disability Sports in India: How Para Sports Are Creating New Opportunities for Athletes",
+    date: "2026-12-02",
+    excerpt:
+      "From 14 medals in 2010 to 114 at the 2026 Asian Para Games — how India's para sports ecosystem is opening doors for a new generation of athletes.",
+    coverImage: "/images/blog/disability-sports-india-cover.webp",
+    body: [
+      { type: "paragraph", text: "Let's start with one number." },
+      {
+        type: "paragraph",
+        text: "At the first Asian Para Games in 2010, India won 14 medals — and in October 2026, it won 114. That jump didn't just happen by accident, and it says a lot about where disability sports in India are heading. Para sports used to sit at the edge of the national conversation, and now they're producing some of the country's most remarkable sporting stories.",
+      },
+      { type: "heading", text: "A few years that changed the picture" },
+      {
+        type: "paragraph",
+        text: "Many people point to Rio 2016 as the turning point. India won four medals there, its best tally in 32 years, and a lot of young athletes with disabilities watched it on TV and realised a sporting career might be possible for them too.",
+      },
+      {
+        type: "paragraph",
+        text: "Then came Tokyo, and then Paris. At Paris 2024, India won 29 medals — seven gold, nine silver and 13 bronze — the best in its Paralympic history, and that was a big step up, because the previous best was 19 medals at Tokyo 2020. The squad was also the biggest India has sent: 84 para-athletes across 12 disciplines, including new ones like para-cycling, para-rowing and blind judo.",
+      },
+      {
+        type: "paragraph",
+        text: "There were firsts, too. Preethi Pal's bronze in the women's 100m T35 was India's first Paralympic medal in a track event.",
+      },
+      { type: "heading", text: "And then Nagoya" },
+      {
+        type: "paragraph",
+        text: "This October's Asian Para Games in Aichi-Nagoya added another chapter. India won 114 medals — 30 gold, 35 silver and 49 bronze — finishing fourth overall. The previous best was 108 medals at Hangzhou, and India managed the new record with 168 athletes, compared with 309 there.",
+      },
+      {
+        type: "paragraph",
+        text: "There was a quieter story as well. Para swimming went from one medal at the previous edition to 11 this time — that kind of spread across sports is what a real system looks like, as opposed to a few stars carrying the load.",
+      },
+      { type: "heading", text: "What's actually helping?" },
+      {
+        type: "paragraph",
+        text: "Talent has always been there, but what's changed is the support around it.",
+      },
+      {
+        type: "list",
+        items: [
+          "Funding and stipends: the Target Olympic Podium Scheme (TOPS) has become central. At Paris, more than half the para-athletes were part of TOPS. Core group athletes receive a monthly out-of-pocket allowance of ₹50,000 along with funding for their training. Athletes also get help with equipment, training abroad and international events.",
+          "Grassroots pathways: Khelo India Para Games give newcomers a place to compete. More than 1,300 athletes took part in each of the 2023 and 2025 editions. Some Khelo India athletes also get a monthly stipend of ₹10,000.",
+          "Visibility: medals do something that policy can't. They show a child in a small town, and her parents, that this is a real option.",
+        ],
+      },
+      { type: "heading", text: "What opportunities does this create?" },
+      {
+        type: "paragraph",
+        text: "For athletes, the most obvious one is a proper career path, from local competition to national camps and international events, but the effects spread wider.",
+      },
+      {
+        type: "list",
+        items: [
+          "More sports to choose from: from shooting, archery and swimming to judo, badminton, athletics and para cricket, more disciplines are now open to athletes with different abilities and interests.",
+          "Better support systems: coaches, physios, classifiers and equipment suppliers are all part of the picture, which means jobs and skills too.",
+          "A shift in attitudes: when para-athletes are in the news for what they win, conversations about disability start with ability.",
+          "Opportunities for brands and communities: sponsors, schools, clubs and local organisations can all play a part in making sport accessible.",
+        ],
+      },
+      { type: "heading", text: "The gaps are still real" },
+      {
+        type: "paragraph",
+        text: "None of this means the job is done. Costs are still a barrier for many. One athlete has said that a monthly stipend of ₹10,000 would help cover the salary of her escort, while accessible training facilities, equipment and travel are uneven across the country, especially outside big cities, and many talented people with disabilities never get found at all.",
+      },
+      { type: "heading", text: "How can you or someone you know get started?" },
+      {
+        type: "list",
+        items: [
+          "Start local: ask nearby sports clubs, academies and schools about inclusive programs.",
+          "Find your state para sports body: the Paralympic Committee of India is the apex body, and state-level associations can point you to coaches and events.",
+          "Learn about classification: para sports group athletes by type and level of impairment, so it helps to understand which category applies.",
+          "Try more than one sport: many athletes discover their best fit after a few tries.",
+          "Look into Khelo India Para Games: they're a useful first stage for competition and talent spotting.",
+        ],
+      },
+      { type: "heading", text: "The short version" },
+      {
+        type: "paragraph",
+        text: "India's para-athletes are winning more, in more sports, with deeper support behind them. That's good news, but it's also a reminder that talent needs access to become results. The more doors that open, the more stories like these we'll hear.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What are para sports?",
+            a: "Para sports are sports adapted for athletes with physical, visual or intellectual impairments. They have their own classification systems to make competition fair.",
+          },
+          {
+            q: "How well has India done in disability sports recently?",
+            a: "Very well — India won a record 29 medals at the Paris 2024 Paralympics and a record 114 at the 2026 Asian Para Games.",
+          },
+          {
+            q: "How can an athlete with a disability get started in para sports?",
+            a: "Start with local clubs, academies or schools, then connect with your state para sports association or the Paralympic Committee of India for guidance on classification and competitions.",
+          },
+          {
+            q: "Is there financial support for para-athletes in India?",
+            a: "Yes — schemes such as TOPS and Khelo India provide stipends, training and equipment support to selected athletes, though support is competitive and depends on performance and selection.",
+          },
+        ],
+      },
+    ],
+  },
 ];

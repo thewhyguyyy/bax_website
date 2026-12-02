@@ -85,6 +85,19 @@ export default async function BlogPostPage({ params }) {
                 </ul>
               )}
 
+              {block.type === "image" && (
+                <figure>
+                  <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl">
+                    <Image src={block.src} alt={block.alt ?? ""} fill className="object-cover" />
+                  </div>
+                  {block.caption && (
+                    <figcaption className="mt-2 text-center font-body text-xs text-indigo-900/50">
+                      {block.caption}
+                    </figcaption>
+                  )}
+                </figure>
+              )}
+
               {block.type === "faq" && (
                 <div className="space-y-6 rounded-2xl bg-lavender-50 p-6 sm:p-8">
                   <h2 className="font-display text-xl font-bold uppercase tracking-wide text-indigo-900 sm:text-2xl">
