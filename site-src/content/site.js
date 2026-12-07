@@ -1138,4 +1138,120 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    slug: "disability-sports-in-india-opportunities-progress-future",
+    title: "Disability Sports in India: Opportunities, Progress and the Future of Inclusive Sports",
+    date: "2026-12-06",
+    excerpt:
+      "From one medal at London 2012 to a record 114 at the 2026 Asian Para Games — where India's para sports story stands, and where it's heading toward LA 2028.",
+    coverImage: "/images/blog/asian-para-games-2026-medalist.jpg",
+    body: [
+      {
+        type: "paragraph",
+        text: "15 years ago, India won a single medal at the London 2012 Paralympics. Today, analysts openly talk about the country winning around 40 at Los Angeles 2028. That's a remarkable shift in a short time, and it raises an obvious question: what's next for disability sports in India?",
+      },
+      { type: "paragraph", text: "Here's where things stand, and where they're heading." },
+      { type: "heading", text: "How far India has come" },
+      { type: "paragraph", text: "The recent record tells the story." },
+      {
+        type: "list",
+        items: [
+          "London 2012: just one medal.",
+          "Paris 2024: 29 medals, India's best ever, which put it 18th in the standings.",
+          "Glasgow 2026 Commonwealth Games: seven medals for India's para-athletes, three of them gold.",
+          "Aichi-Nagoya 2026 Asian Para Games: a record 114 medals. The campaign also included five world records and nine Asian records.",
+        ],
+      },
+      { type: "heading", text: "What's driving it" },
+      {
+        type: "paragraph",
+        text: "The Paralympic Committee of India credits several things: the Target Olympic Podium Scheme, the Khelo India Para Games and better facilities at the NSCI Training Centre. Corporate backing is growing too — the PCI president has stressed the importance of corporate involvement in para sports.",
+      },
+      {
+        type: "paragraph",
+        text: "Hosting matters as well. India held the World Para Athletics Championships for the first time in 2025 in New Delhi, which brought top-level competition and visibility to home crowds.",
+      },
+      { type: "heading", text: "Opportunities for athletes today" },
+      {
+        type: "list",
+        items: [
+          "Clear pathways: local clubs and state associations lead to national events, then international competition.",
+          "Khelo India Para Games: a national stage for newcomers, with its second edition held in 2025 at the Jawaharlal Nehru Stadium.",
+          "Government support: schemes like TOPS help with training, equipment and travel.",
+          "More sports to choose from: athletics, shooting, archery, badminton, swimming, powerlifting and judo are all producing medals.",
+          "A bigger ecosystem: coaches, classifiers, physios and sports scientists now have more reason to specialise in para sport.",
+        ],
+      },
+      { type: "heading", text: "What the future could look like" },
+      {
+        type: "paragraph",
+        text: "Los Angeles 2028: India has its next big target. After the Asian Para Games, the Prime Minister told athletes to use this success as a launch pad, with the aim of having as many Indian players at LA 2028 as possible. The PCI says its preparations began three years ago. Some athletes have already secured places: shooter Manish Narwal's silver at the Asian Para Games earned India a quota place for LA 2028.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/asian-para-games-2026-medalist.jpg",
+        alt: "An Indian para-shooter holding his medal and the Asian Para Games 2026 mascot on the podium",
+        caption: "A medalist at the 2026 Asian Para Games in Aichi-Nagoya.",
+      },
+      {
+        type: "paragraph",
+        text: "A bigger medal count: analyst Boria Majumdar has suggested India's 29 medals in Paris could become 40 in Los Angeles. That's one view, not a promise.",
+      },
+      {
+        type: "paragraph",
+        text: "New sports: there's even talk of para cricket. After cricket's return to the Olympics at LA 2028, the head of World Para Athletics said there is “a possibility” of para cricket joining the Paralympics, provided an ecosystem is in place. It's early days, but it shows how the conversation is widening.",
+      },
+      {
+        type: "paragraph",
+        text: "A deeper base: the real test is whether more people at grassroots level get to play, not just the elite few.",
+      },
+      { type: "heading", text: "What still needs work" },
+      {
+        type: "list",
+        items: [
+          "Access: ramps, accessible washrooms, transport and trained coaches are uneven, especially outside big cities.",
+          "Talent identification: many gifted people with disabilities are never found.",
+          "Equipment costs: sports wheelchairs, prosthetics and adaptive gear can be expensive.",
+          "Support beyond the podium: careers, education and funding after sport matter too.",
+          "Awareness: families and schools still need to see sport as an option.",
+        ],
+      },
+      { type: "heading", text: "What you can do" },
+      {
+        type: "list",
+        items: [
+          "Athletes: contact your state para sports association and ask about classification.",
+          "Parents and teachers: look for inclusive sessions and speak up when none exist.",
+          "Clubs: make your venue and sessions accessible, then tell people.",
+          "Businesses: sponsor an athlete, a club or equipment.",
+        ],
+      },
+      { type: "heading", text: "The short version" },
+      {
+        type: "paragraph",
+        text: "India's disability sports story is moving from isolated success to a system. The medals are the visible part. The harder, more important work is making sure that a child in a small town, with the right support, can find a sport and a coach. That's where the future of inclusive sport will be decided.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "How is India performing in para sports?",
+            a: "Very well. India won 29 medals at Paris 2024, seven at the Glasgow 2026 Commonwealth Games, and a record 114 at the 2026 Asian Para Games.",
+          },
+          {
+            q: "What support is available for para-athletes in India?",
+            a: "Schemes like TOPS, the Khelo India Para Games and national training centres provide funding, competition and facilities, though support is competitive.",
+          },
+          {
+            q: "What is next for India in para sports?",
+            a: "The next major target is the Los Angeles 2028 Paralympics, with athletes already qualifying for quota places.",
+          },
+          {
+            q: "Could cricket become a Paralympic sport?",
+            a: "It's possible but not decided. Officials have said there is a possibility, provided a proper ecosystem is in place.",
+          },
+        ],
+      },
+    ],
+  },
 ];
