@@ -1254,4 +1254,274 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    slug: "para-sports-in-india-participation-opportunities",
+    title: "Para Sports in India: Sports, Participation and Opportunities for Athletes",
+    date: "2026-12-09",
+    excerpt:
+      "From 19 Paralympians in 2016 to 84 in 2024 — how participation in India's para sports has grown, and how to find your way in.",
+    coverImage: "/images/blog/para-sports-community-group.webp",
+    body: [
+      { type: "paragraph", text: "In 2016, India sent 19 para-athletes to the Paralympics. In 2024, it sent 84." },
+      {
+        type: "paragraph",
+        text: "That fourfold jump is the clearest sign of how para sports in India have changed. More athletes with disabilities are taking part, in more sports, from more places. Here's what participation looks like now, and how people with disabilities can find a way in.",
+      },
+      { type: "heading", text: "Participation, in numbers" },
+      { type: "paragraph", text: "India's Paralympic squad has grown with each Games:" },
+      {
+        type: "list",
+        items: [
+          "Rio 2016: 19 athletes, 4 medals.",
+          "Tokyo 2020: 54 athletes, 19 medals.",
+          "Paris 2024: 84 athletes, 29 medals.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The spread of sports has widened too. India competed in 12 sports at Paris, up from nine at Tokyo — archery, athletics, badminton, canoeing, cycling, blind judo, powerlifting, rowing, shooting, swimming, table tennis and taekwondo, with para-cycling, para-rowing and blind judo all new.",
+      },
+      {
+        type: "paragraph",
+        text: "Athletics had by far the biggest squad, with 38 athletes. Badminton came next with 13, then shooting with 10.",
+      },
+      { type: "heading", text: "Where participation starts" },
+      {
+        type: "paragraph",
+        text: "Most para-athletes don't begin at the Paralympics. They begin at a local club, a school or a state event. The national stage for newcomers is the Khelo India Para Games. The first edition took place in December 2023 across seven sports, and more than 1,300 athletes took part in each of the 2023 and 2025 editions.",
+      },
+      {
+        type: "paragraph",
+        text: "It's also a real talent pipeline. Twenty-five Khelo India athletes were part of India's 84-member Paris squad, and five of them came home with medals.",
+      },
+      { type: "heading", text: "Who can take part" },
+      {
+        type: "paragraph",
+        text: "Para sports are open to people with physical, visual and intellectual impairments. Athletes are grouped by classification, which matches people with similar activity limitations so competition stays fair. That means sports for disabled athletes aren't one thing — they cover a wide range of bodies, abilities and interests.",
+      },
+      { type: "heading", text: "What opportunities are there?" },
+      {
+        type: "list",
+        items: [
+          "A clear pathway: local clubs lead to state and national events, then international competition.",
+          "Support schemes: Khelo India athletes receive coaching, equipment, medical care and a monthly out-of-pocket allowance, and elite athletes can be backed through TOPS.",
+          "More sports to choose from: racquet sports, shooting, swimming, athletics, judo and more are all active.",
+          "A growing support network: coaches, classifiers, physios and equipment suppliers are all part of it.",
+          "Visibility: every medal shows another young person that sport is open to them.",
+        ],
+      },
+      { type: "heading", text: "Honest barriers" },
+      {
+        type: "paragraph",
+        text: "Participation is rising, but it isn't easy for everyone. Accessible grounds and transport are uneven, especially outside big cities, and adaptive equipment can be expensive. Trained coaches are still scarce in many places, and many people with disabilities never hear that para sport exists. Closing those gaps matters as much as winning medals.",
+      },
+      { type: "heading", text: "How to get started" },
+      {
+        type: "list",
+        items: [
+          "Start with what you enjoy: you're more likely to keep going.",
+          "Visit a local club or academy and ask about inclusive sessions.",
+          "Contact your state para sports association or the Paralympic Committee of India.",
+          "Ask about classification so you know which events suit you.",
+          "Try more than one sport, from swimming and athletics to archery, badminton or para cricket.",
+          "Look out for the Khelo India Para Games as a first step into competition.",
+        ],
+      },
+      { type: "heading", text: "The short version" },
+      {
+        type: "paragraph",
+        text: "Participation in para sports in India has grown quickly, and the pathway is clearer than it's ever been. The next step is getting more athletes with disabilities onto it, especially those in smaller towns who haven't heard of it yet.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "How many para-athletes did India send to the Paris 2024 Paralympics?",
+            a: "India sent a record 84 athletes who competed in 12 sports.",
+          },
+          {
+            q: "What are para sports?",
+            a: "Sports adapted for athletes with physical, visual or intellectual impairments, with classification systems to keep competition fair.",
+          },
+          {
+            q: "How can people with disabilities start playing para sports in India?",
+            a: "Begin with a local club or academy, then contact your state para sports association or the Paralympic Committee of India for guidance on classification and events.",
+          },
+          {
+            q: "What is the Khelo India Para Games?",
+            a: "It's a national multi-sport event for para-athletes, with over 1,300 athletes taking part in both the 2023 and 2025 editions.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "para-athletics-events-participation-opportunities",
+    title: "Para Athletics: Events, Participation and Opportunities for Athletes with Disabilities",
+    date: "2026-12-10",
+    excerpt:
+      "A guide to how para athletics works — classification, events, and the different ways to get involved, from athlete to guide runner to coach.",
+    coverImage: "/images/blog/wheelchair-sprinter-cover.webp",
+    body: [
+      {
+        type: "paragraph",
+        text: "While viewing a para-athletics final, the obvious observations are the high speed of competitors — wheelchair 100m athletes can outpace the majority of club athletes — and also the variety of adaptations used.",
+      },
+      {
+        type: "paragraph",
+        text: "Such variety is central to the nature of para-athletics. Below are details of the events, together with information on participation and career progression.",
+      },
+      { type: "heading", text: "What para athletics is" },
+      {
+        type: "paragraph",
+        text: "It is track and field for people with physical, visual or intellectual disabilities. It is one of the largest sports within the Paralympic Games and is one of the easiest physically disabled sports to begin, due to the wide variety of classes available.",
+      },
+      {
+        type: "paragraph",
+        text: "While the main types of events are the same — sprints, middle and long distance, jumping and throwing — what varies is the class of athlete.",
+      },
+      { type: "heading", text: "Classification" },
+      {
+        type: "paragraph",
+        text: "Every athlete gets a class made of a letter and a number. T means track (and jumps); F means field (throws). The number shows the type of impairment and how much it affects the athlete.",
+      },
+      {
+        type: "list",
+        items: [
+          "11–13: visual impairment (11 is the most severe).",
+          "20: intellectual impairment.",
+          "31–38: coordination impairments, such as cerebral palsy.",
+          "40–41: short stature.",
+          "42–47: limb deficiency or impaired muscle power, competing standing.",
+          "51–57: athletes competing in a wheelchair or seated.",
+          "61–64: lower-limb deficiency, competing with a prosthesis.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "So a T54 athlete races in a wheelchair, while an F64 athlete throws standing on a prosthetic leg. Athletes compete against others in the same or similar classes — that's what keeps results fair.",
+      },
+      { type: "heading", text: "The events, explained" },
+      {
+        type: "paragraph",
+        text: "Sprints (100m, 200m, 400m): almost all classes can sprint. Those in the T11 and T12 visually-impaired classes can do so with the aid of a sighted guide, who is attached to the athlete via a short cord. Both must pass the finishing line in the correct sequence, and both can be awarded medals.",
+      },
+      {
+        type: "paragraph",
+        text: "Middle and long distance (800m to marathon): wheelchair middle and long distance is a popular event. It involves athletes competing in lightweight three-wheeled wheelchairs, and is among the fastest of all middle and long distance sports.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/wheelchair-racers-pack.webp",
+        alt: "A pack of wheelchair racers competing on a track",
+        caption: "Wheelchair racing is among the fastest events in para athletics.",
+      },
+      {
+        type: "paragraph",
+        text: "Jumps (long jump, high jump): generally for standing athletes. Those with limb deficiency frequently compete using running blades. Visually impaired athletes also long jump with the aid of a ‘caller’, who stands next to the board and uses clapping or verbal signals to assist with their approach run.",
+      },
+      {
+        type: "paragraph",
+        text: "Throws (shot put, discus, javelin, club throw): athletes sit and throw from a ground-anchored throwing frame. The club throw is exclusive to para-athletics; athletes in classes with significant upper body or trunk impairments often specialise in this.",
+      },
+      {
+        type: "paragraph",
+        text: "Frame running: this new event is for those with significant coordination difficulties. Athletes run in a three-wheeled frame which includes a seat and body support. Frame running is quickly expanding at a club level.",
+      },
+      { type: "heading", text: "Who takes part, and how" },
+      {
+        type: "paragraph",
+        text: "Para athletics isn't only for elite Paralympic athletes. People get involved in several ways.",
+      },
+      { type: "heading", text: "As an athlete" },
+      {
+        type: "list",
+        items: [
+          "Find a club or academy that welcomes para athletes. Many regular athletics clubs will train you if you ask.",
+          "Contact your state para sports association or the Paralympic Committee of India. They can point you to coaches and competitions.",
+          "Get classified: you'll need a medical diagnosis and an assessment by trained classifiers. Your association can explain the process.",
+          "Try more than one event: a lot of athletes start as sprinters and discover they're better throwers, or the other way round.",
+        ],
+      },
+      { type: "heading", text: "As a guide runner" },
+      {
+        type: "paragraph",
+        text: "Sighted runners who are fast and reliable are always in demand. If you're a club athlete, guiding is one of the most direct ways to support para sports.",
+      },
+      { type: "heading", text: "As a coach, volunteer or official" },
+      {
+        type: "paragraph",
+        text: "Clubs need coaches who understand classification, plus helpers at meets, classifiers and technical officials. You don't need a disability to be part of the sport.",
+      },
+      { type: "heading", text: "The competition ladder" },
+      { type: "paragraph", text: "Most athletes move up through:" },
+      {
+        type: "list",
+        items: [
+          "Local and district meets",
+          "State championships",
+          "National para athletics championships",
+          "Khelo India Para Games",
+          "Asian Para Games and the World Para Athletics Championships",
+          "The Paralympic Games",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "India's recent results show how far that ladder can take you. At Paris 2024, India's para athletes won 17 athletics medals, the country's best ever in the sport.",
+      },
+      { type: "heading", text: "What opportunities it opens up" },
+      {
+        type: "list",
+        items: [
+          "A real sporting career: there are selection camps, national teams and international events.",
+          "Funding and support: government schemes such as TOPS back elite para athletes with training, coaching and equipment.",
+          "Jobs around the sport: coaching, classification, physiotherapy, sports science and equipment are all growing areas.",
+          "Confidence and independence: training, travel and competing build skills that carry into everyday life.",
+          "Visibility: every result helps change how people see disability, and shows the next generation that para sports are a real option.",
+        ],
+      },
+      { type: "heading", text: "Do I need special equipment to start?" },
+      {
+        type: "paragraph",
+        text: "Not usually. Most standing athletes start with ordinary running shoes. Racing wheelchairs, throwing frames and blades come later, and clubs or associations can often help you access them.",
+      },
+      { type: "heading", text: "Am I too old to start?" },
+      {
+        type: "paragraph",
+        text: "No. Plenty of athletes take up the sport in their 20s or 30s, and many people simply train for fitness rather than competition.",
+      },
+      { type: "heading", text: "What if I'm not sure which class I'd be in?" },
+      {
+        type: "paragraph",
+        text: "That's normal. Start training anyway, and ask your association about classification as you get more serious.",
+      },
+      { type: "heading", text: "The short version" },
+      {
+        type: "paragraph",
+        text: "Almost all people can participate in para-athletics. Competition is fairly conducted through an established classification structure, and there is a clear career development route from local tracks to the Paralympics. Whether you wish to be an athlete, guide runner, coach or volunteer, there is a role for you — ideally, initial involvement is by attending training sessions.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is para athletics?",
+            a: "It's track and field for athletes with physical, visual or intellectual impairments, with athletes grouped into classes so they compete against others with similar impairments.",
+          },
+          {
+            q: "What do T and F mean in para athletics?",
+            a: "T stands for track and jumps, and F for field (throwing) events. The number after the letter shows the type and level of impairment.",
+          },
+          {
+            q: "What is a guide runner?",
+            a: "A sighted athlete who runs alongside a visually impaired sprinter, joined by a tether, to help them run straight and safely.",
+          },
+          {
+            q: "How can I start in para athletics in India?",
+            a: "Join a local club, contact your state para sports association or the Paralympic Committee of India, and ask about classification and upcoming meets.",
+          },
+        ],
+      },
+    ],
+  },
 ];
