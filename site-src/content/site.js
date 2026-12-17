@@ -1524,4 +1524,258 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    slug: "paralympic-sports-classification-explained",
+    title: "Paralympic Sports Explained: A Guide to Sports and Competition Categories",
+    date: "2026-12-16",
+    excerpt:
+      "Codes like S7, SL3 and SH1 look like a secret language until you learn the logic behind them. Here's a plain-English guide to Paralympic sports and classification.",
+    coverImage: "/images/blog/paralympic-classification-cover.jpg",
+    body: [
+      {
+        type: "paragraph",
+        text: "Watch any Paralympic broadcast and you'll hear commentators refer to competitors as, for example, an 'S7 swimmer', an 'SL3 badminton player' or an 'SH1 shooter'. To the uninitiated it can sound like a secret language. In reality, the system is highly logical — once you understand the key points, following Paralympic sport becomes straightforward.",
+      },
+      { type: "heading", text: "Two key concepts" },
+      {
+        type: "paragraph",
+        text: "There are 22 sports at the summer Paralympics, including archery, athletics, badminton, boccia, canoeing, cycling, equestrian, blind football, goalball, judo, powerlifting, rowing, shooting, sitting volleyball, swimming, table tennis, taekwondo, triathlon, wheelchair basketball, wheelchair fencing and wheelchair tennis.",
+      },
+      {
+        type: "paragraph",
+        text: "Classification is used to identify who is allowed to compete in each sport. Athletes are organised into classes reflecting how their particular impairment(s) affect them in that sport, which keeps competition fair. An athlete may be classified differently in different sports, since each sport uses its own set of classifications.",
+      },
+      { type: "heading", text: "Classifications, sport by sport" },
+      {
+        type: "paragraph",
+        text: "Athletics: classes use a letter — T for track, F for field — followed by a number showing the type and extent of an athlete's impairment. T35 is a track class; F64 is a field class.",
+      },
+      {
+        type: "paragraph",
+        text: "Swimming: the letter shows the stroke style — S for freestyle, butterfly and backstroke; SB for breaststroke; SM for individual medley. Numbers show the class: 1–10 for physical impairment, 11–13 for visual impairment and 14 for intellectual impairment. Lower numbers mean more severe impairment, so an S2 swimmer is more affected than an S10 swimmer. S11 swimmers, who have very poor eyesight, compete in blacked-out eyeglasses to keep competition fair.",
+      },
+      {
+        type: "paragraph",
+        text: "Badminton: wheelchair players are classed WH1 (more severe impairment in legs and torso) or WH2. Standing players with lower-limb impairments are SL3 (more severe) or SL4. Players with upper-limb impairments compete in SU5, and there's an SH6 class for players of short stature.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/wheelchair-fencing-sabre.jpg",
+        alt: "Close-up of a wheelchair fencer gripping a sabre",
+        caption: "Each sport runs its own classification system, built around how an impairment affects performance in that specific sport.",
+      },
+      {
+        type: "paragraph",
+        text: "Shooting: SH denotes shooting. Athletes who need no assistance to aim and fire, sitting or standing, compete in SH1. Those with upper-limb impairments who use a shooting stand compete in SH2.",
+      },
+      {
+        type: "paragraph",
+        text: "Table tennis: there are 11 classes in total — 5 for sitting players and 6 for standing players.",
+      },
+      { type: "heading", text: "Indian athletes you may have seen" },
+      {
+        type: "paragraph",
+        text: "At Paris 2024, Avani Lekhara competed in the women's 10m air rifle standing SH1 class. Manoj Sarkar and Manasi Joshi competed in SL3 singles badminton, and Sukant Kadam in SL4 singles. Suhas Yathiraj and Palak Kohli competed in SL3-SU5 mixed doubles, while Suyash Jadhav competed in the 50m butterfly S7 class.",
+      },
+      { type: "heading", text: "Why classification matters" },
+      {
+        type: "paragraph",
+        text: "Classification allows far more people to take part in Paralympic sport. Athletes compete in events tailored to their class, so results stay fair. Importantly, athletes compete against others with similar types of impairment, as determined by how it affects them in that particular sport — not against their actual diagnosis. Two athletes with very different conditions can end up in the same class if the practical effect on performance is similar.",
+      },
+      { type: "heading", text: "What about cricket?" },
+      {
+        type: "paragraph",
+        text: "Para-cricket isn't part of the Paralympic programme, but it has its own national and global competitions governed by separate rules. It's a good reminder that disability sport keeps developing well beyond the Paralympic schedule.",
+      },
+      { type: "heading", text: "How to follow along" },
+      {
+        type: "list",
+        items: [
+          "First look at the sport, then check the class code.",
+          "Remember the different letters used per sport — athletics (T/F), swimming (S/SB/SM), badminton (WH/SL/SU), shooting (SH).",
+          "Generally, lower numbers within a classification mean more severe impairment.",
+          "Never compare athletes from different classes — fair competition depends on staying within a class.",
+          "Watch a few events and the system starts to make sense quickly.",
+        ],
+      },
+      { type: "heading", text: "If you want to get involved" },
+      {
+        type: "list",
+        items: [
+          "Check with local sports clubs and academies for inclusive sporting opportunities near you.",
+          "Ask your state para-sports body and/or the Paralympic Committee of India about classifications and how to get assessed.",
+          "Try out a few sports before settling on one.",
+          "Talk to a doctor or physiotherapist before starting any vigorous new activity.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The Paralympics can look complicated at first, but it's built on one simple idea: keep competition fair by grouping athletes according to how their impairment affects them in that sport. Each sport has its own letters and numbers, but the underlying logic is the same everywhere. Learn the codes, watch a few events, and classification stops looking like a secret language.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What sports are included in the Paralympics?",
+            a: "22 sports feature in the summer Paralympics programme, including athletics, swimming, badminton, shooting, wheelchair basketball, goalball, judo and boccia.",
+          },
+          {
+            q: "What is Paralympic classification?",
+            a: "A system that identifies which athletes may compete in a sport and groups them into classes based on how their impairment affects them in that sport, so competition stays fair.",
+          },
+          {
+            q: "What do classifications such as S7, SL3 and SH1 mean?",
+            a: "They identify an athlete's class. In swimming, S shows the stroke category and the number shows impairment level. In badminton, SL3 is standing players with lower-limb impairments. In shooting, SH1 is athletes who aim and fire unassisted.",
+          },
+          {
+            q: "Is cricket a Paralympic sport?",
+            a: "No. Para-cricket isn't on the Paralympic programme, though it runs its own national and international competitions under separate rules.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "choosing-sports-for-people-with-physical-disabilities",
+    title: "Choosing Sports for People with Physical Disabilities: Options and Considerations",
+    date: "2026-12-17",
+    excerpt:
+      "With so many sports open to disabled athletes, picking one that will still hold your interest six months from now can be hard. A practical guide to narrowing it down.",
+    coverImage: "/images/blog/choosing-sports-cover.jpg",
+    body: [
+      {
+        type: "paragraph",
+        text: "There are numerous sports open to disabled people, which is a good problem to have — but deciding which one is going to sustain your interest six months from now can be difficult. Some sports are popular and widely televised, yet may not feel right once you try them at a local facility. Conversely, something less obvious may turn out to be your sport.",
+      },
+      {
+        type: "paragraph",
+        text: "Here's a practical way to think it through.",
+      },
+      { type: "heading", text: "Five questions worth asking yourself" },
+      {
+        type: "list",
+        items: [
+          "Why do you want to play sport? Social interaction tends to favour team sports. If you're chasing personal performance milestones, swimming and athletics are good choices.",
+          "What type of sport suits you? Some people enjoy lively, physically demanding sports; others prefer more sedate, controlled ones — archery and shooting, for example.",
+          "What does your body need? Think about energy levels, pain, fatigue, and which parts of your body you want to use (or avoid using). This narrows things down quickly.",
+          "Where can you actually play? Pick something accessible — check for local clubs, sports schools, pools and courts near you.",
+          "What can you spend? Some sports need almost no equipment; others need specialist gear like sports wheelchairs or prostheses. Ask clubs what they can lend or provide before you buy anything.",
+        ],
+      },
+      { type: "heading", text: "Sports by the kind of experience you want" },
+      { type: "heading", text: "Team sports" },
+      {
+        type: "list",
+        items: [
+          "Wheelchair basketball",
+          "Sitting volleyball",
+          "Wheelchair rugby",
+          "Para cricket",
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/choosing-sports-cover.jpg",
+        alt: "A group of athletes playing wheelchair basketball on an indoor court",
+        caption: "Team sports like wheelchair basketball suit people who want the social side of sport, not just the fitness side.",
+      },
+      { type: "heading", text: "Self-directed, individual sports" },
+      {
+        type: "list",
+        items: [
+          "Para swimming",
+          "Para athletics — track, jump and throw events",
+          "Hand cycling and modified bikes",
+        ],
+      },
+      { type: "heading", text: "Precision sports" },
+      {
+        type: "list",
+        items: ["Para archery", "Para shooting", "Boccia"],
+      },
+      { type: "heading", text: "Fast-paced racket sports" },
+      {
+        type: "list",
+        items: ["Para badminton", "Para table tennis", "Wheelchair tennis"],
+      },
+      { type: "heading", text: "Low-impact sports" },
+      {
+        type: "list",
+        items: ["Adaptive yoga", "Seated gym exercises", "Walking or wheeling groups"],
+      },
+      { type: "heading", text: "A starting point by what your body does" },
+      {
+        type: "list",
+        items: [
+          "Use a wheelchair: wheelchair basketball, wheelchair tennis, para athletics (wheelchair racing), table tennis.",
+          "Limited arm function: boccia, swimming, shooting with adapted equipment.",
+          "Limited leg function: sitting volleyball, archery, table tennis, hand cycling.",
+          "Use a prosthesis: athletics, swimming, cycling.",
+          "Prone to fatigue: shooting, archery, adaptive yoga, table tennis.",
+          "Looking for social interaction: team sports and racket sports held at clubs.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "These are only starting suggestions. Many athletes discover their favourite sport isn't the obvious one on this list — it's worth trying a few before deciding.",
+      },
+      { type: "heading", text: "Health and safety first" },
+      {
+        type: "paragraph",
+        text: "Talk to your doctor or physiotherapist before starting, especially if you have pain or a long-term health condition. Build up both the duration and intensity of exercise gradually. Make sure any sports wheelchair or prosthesis is correctly fitted — poorly fitted equipment causes injuries. Always warm up, cool down, and take breaks when you need them.",
+      },
+      { type: "heading", text: "You don't need to think about classification yet" },
+      {
+        type: "paragraph",
+        text: "As you move toward more competitive sport, you'll come across classification — the system that groups athletes by how their disability affects them in a given sport, to keep competition fair. You don't need to worry about this when you're starting out; your state para-sports body or a coach can walk you through it once you're ready to compete.",
+      },
+      { type: "heading", text: "It's fine to start later in life" },
+      {
+        type: "paragraph",
+        text: "Many disabled athletes begin in their 20s or well beyond, sometimes after an illness or a change in life circumstances. Starting as an adult has real advantages: access to relaxed, non-competitive classes, coaches who specialise in working with adults, and shorter sessions rather than long, highly intensive ones.",
+      },
+      { type: "heading", text: "Para sport in India is growing fast" },
+      {
+        type: "paragraph",
+        text: "India competed in 12 sports at Paris 2024, up from 9 at Tokyo 2020. Initiatives like the Khelo India Para Games have given new entrants a real platform to try competitive sport — over 1,300 athletes took part in both the 2023 and 2025 editions.",
+      },
+      { type: "heading", text: "A simple way to actually decide" },
+      {
+        type: "list",
+        items: [
+          "Shortlist 3 sports that appeal to you.",
+          "Find local clubs or academies for each.",
+          "Ask for a trial or test session at each one.",
+          "Notice how you feel after each session — physically and otherwise.",
+          "Pick one to properly try for three months before deciding.",
+          "Contact your state para-sports organisation or the Paralympic Committee of India for events and further information.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The right sport is the one that matches your body, meets what you actually need from it, and makes you want to show up again next week. Use the guidance above to explore a few options, then trust yourself to recognise it once you've found it.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What are good sports for disabled people?",
+            a: "It varies person to person. Commonly chosen sports include para swimming, wheelchair basketball, para athletics, para badminton, para table tennis, archery and shooting.",
+          },
+          {
+            q: "How do disabled people choose a sport?",
+            a: "Think through what you want from sport, what your body needs, how accessible it is, and what it costs — then trial a few options before settling on one.",
+          },
+          {
+            q: "Are there sports suitable for disabled adults who are new to sport?",
+            a: "Yes. Many clubs run relaxed, non-competitive sessions, and plenty of athletes start sport as adults.",
+          },
+          {
+            q: "Should I get medical advice before starting a sport?",
+            a: "It's sensible to, especially if you have pain, a long-term health condition, or haven't exercised in a while.",
+          },
+        ],
+      },
+    ],
+  },
 ];
